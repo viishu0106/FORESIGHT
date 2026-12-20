@@ -1,4 +1,4 @@
-live aap: file:///C:/Users/hp/Documents/study/FORESIGHT/foresight-preview%2007.html
+live aap : ................
 
 # FORESIGHT
 
