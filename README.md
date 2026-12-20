@@ -1,3 +1,5 @@
+live aap: file:///C:/Users/hp/Documents/study/FORESIGHT/foresight-preview%2007.html
+
 # FORESIGHT
 
 A working, responsive concept application built from the attached FORESIGHT design brief. It combines a ground-level architectural blueprint city with a cursor-local photo reveal and a practical spatial-planning workspace.
